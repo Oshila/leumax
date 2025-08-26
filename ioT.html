@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI & Robotics - Leumax</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-900">
+
+<header class="fixed top-0 inset-x-0 z-50 bg-white/70 backdrop-blur border-b border-gray-200">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-16 h-[70px] flex items-center justify-between">
+      <!-- Brand -->
+      <a href="/" class="flex items-center gap-3">
+        <img src="/_next/static/media/logo-light.09bdaab9.png" alt="Leumax logo" class="h-8 w-auto" />
+        <span class="sr-only">Leumax Technology</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="/" class="hover:text-orange-400 transition">Home</a></li>
+        <li><a href="services.html" class="hover:text-orange-400 transition">Services</a></li>
+        <li><a href="programs.html" class="hover:text-orange-400 transition">Programs</a></li>
+        <li><a href="about.html" class="hover:text-orange-400 transition">About</a></li>
+        <li><a href="ioT.html" class="hover:text-orange-400 transition">IoT</a></li>
+        <li><a href="product.html" class="hover:text-orange-400 transition">Products</a></li>
+        <li><a href="academy.html" class="hover:text-orange-400 transition">Academy</a></li>
+        
+
+        <li>
+          <a href="contact.html" class="inline-flex items-center gap-2 rounded-2xl px-4 py-2 bg-orange-500 hover:bg-orange-600 transition">
+            Contact Us
+          </a>
+        </li>
+      </ul>
+
+      <!-- Mobile hamburger -->
+      <button id="mobile-toggle" class="md:hidden inline-flex items-center justify-center rounded-lg w-10 h-10 border border-white/10 hover:bg-white/5"
+              aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+        <svg id="icon-open" class="block" width="32" height="32" viewBox="0 0 24 24" fill="none">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <svg id="icon-close" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-white/10 bg-white">
+      <div class="px-5 py-4 space-y-2">
+        <a href="/" class="block px-3 py-2 rounded-lg hover:bg-white/5">Home</a>
+        <a href="services.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Services</a>
+        <a href="programs.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Programs</a>
+        <a href="about.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">About</a>
+        <a href="ioT.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">IoT</a>  
+        <a href="product.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Products</a>
+        <a href="academy.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Academy</a>
+     
+
+        <a href="contact.html" class="block px-3 py-2 rounded-lg bg-orange-500 hover:bg-orange-600 text-center">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+    <!-- Hero Section -->
+    <section class="relative">
+        <img src="images/robotics-bg.jpg" alt="IoT Robotics background" class="w-full h-96 object-cover" />
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center bg-black/50 text-white px-6">
+            <h2 class="text-3xl md:text-5xl lg:text-6xl font-medium">AI & Robotics</h2>
+            <p class="mt-5 max-w-2xl">
+                Robots, IoT and artificial intelligence are leading digital transformation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section class="px-6 lg:px-16 py-24">
+        <div class="max-w-[900px] mx-auto space-y-12">
+
+            <!-- IoT -->
+            <div class="rounded-xl border border-black/10 overflow-hidden bg-white">
+                <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                    <span class="text-lg mr-auto text-black">IoT</span>
+                    <span class="text-black">+</span>
+                </button>
+                <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                    IoT or the Internet of Things refers to the physical objects that are connected to the internet and
+                    share data with other devices. It contains sensors, software, processing abilities, and many other
+                    technologies. IoT devices connect and exchange data with various systems and devices over different
+                    communication networks. IoT is the most used technology nowadays. Whether a kitchen appliance or
+                    security monitor, IoT allows you to connect objects to the networks through embedded devices. Now,
+                    communication between processes, people, and things is possible without any hindrance. With less
+                    human interference, physical objects can share data and collect it through the cloud, mobile
+                    technologies, analytics, big data, cloud computing, and more.
+                </div>
+            </div>
+
+            <!-- Robotics -->
+            <div class="rounded-xl border border-black/10 overflow-hidden bg-white">
+                <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                    <span class="text-lg mr-auto text-black">Robotics</span>
+                    <span class="text-black">+</span>
+                </button>
+                <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                    Robotics is the study and development of robots and their robotic systems. Robotics is an
+                    interdisciplinary branch of engineering and science that combines various engineering disciplines
+                    such as: Mechanical, Electrical, Information, Computer science.
+                </div>
+            </div>
+
+            <!-- AI -->
+            <div class="rounded-xl border border-black/10 overflow-hidden bg-white">
+                <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                    <span class="text-lg mr-auto text-black">Artificial Intelligence</span>
+                    <span class="text-black">+</span>
+                </button>
+                <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                    Artificial intelligence (AI) is technology that enables computers and machines to simulate human
+                    learning, comprehension, problem solving, decision making, creativity and autonomy. Applications and
+                    devices equipped with AI can see and identify objects. They can understand and respond to human
+                    language. They can learn from new information and experience. They can make detailed recommendations
+                    to users and experts. They can act independently, replacing the need for human intelligence or
+                    intervention (a classic example being a self-driving car).
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AI Implementation Section -->
+    <section class="px-6 lg:px-16 py-24">
+        <div class="flex flex-col md:flex-row items-center gap-10 max-w-[1000px] mx-auto">
+            <div class="md:w-[40%]">
+                <img src="images/ai.png" alt="AI Illustration" class="w-full" />
+            </div>
+            <div class="md:max-w-[56%] text-center md:text-left">
+                <h3 class="text-3xl font-medium">We train and implement AI for companies</h3>
+                <p class="mt-4 text-gray-700">
+                    IoT is the most used technology nowadays. From appliances to monitoring systems, IoT allows seamless
+                    connectivity
+                    through embedded devices and cloud technologies.
+                </p>
+                <a href="contact.html"
+                    class="inline-block mt-6 px-6 py-3 border border-orange-400 text-orange-400 rounded hover:bg-orange-400 hover:text-white">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="scroll-mt-24 py-20 text-center border-y border-white/10 bg-black/80">
+        <h2 class="text-2xl md:text-4xl lg:text-5xl font-medium leading-normal mb-6 text-white">
+            Have A Project In Mind? <br class="hidden md:block" /> Let’s Work Together
+        </h2>
+        <a href="contact.html"
+            class="inline-flex items-center gap-2 rounded-2xl px-6 py-3 bg-orange-500 hover:bg-orange-600 transition">
+            Request Quote
+        </a>
+    </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="bg-black/80 text-white px-5 lg:px-16">
+        <div class="max-w-7xl mx-auto py-12 border-b border-white/10 flex flex-col lg:flex-row gap-10">
+            <div class="max-w-sm">
+                <a href="/"><img src="/_next/static/media/logo-light.09bdaab9.png" alt="Leumax logo"
+                        class="h-10 w-auto" /></a>
+                <p class="text-lg mt-5 text-gray-300">
+                    A digital software company in Lagos. We provide Web Design &amp; Development, Branding, SEO,
+                    Digital Marketing, UI/UX, and Mobile App Development.
+                </p>
+            </div>
+
+            <div class="flex gap-20 flex-wrap">
+                <ul class="flex flex-col gap-3 text-gray-300">
+                    <p class="mb-2 text-white font-medium">Company</p>
+                    <a class="hover:text-orange-400 transition" href="/">Home</a>
+                    <a class="hover:text-orange-400 transition" href="/about">About us</a>
+                    <a class="hover:text-orange-400 transition" href="/services">Services</a>
+                    <a class="hover:text-orange-400 transition" href="/academy">Academy</a>
+                </ul>
+
+                <ul class="flex flex-col gap-3 text-gray-300">
+                    <p class="mb-2 text-white font-medium">Programs</p>
+                    <a class="hover:text-orange-400 transition" href="/programs/tech2kids">Tech2kids</a>
+                    <a class="hover:text-orange-400 transition" href="/programs/tech4japa">Tech4japa</a>
+                    <a class="hover:text-orange-400 transition" href="/programs/tech2jobs">Tech2jobs</a>
+                    <a class="hover:text-orange-400 transition" href="/programs/corps2tech">Corps2tech</a>
+                </ul>
+
+                <ul class="flex flex-col gap-3 text-gray-300">
+                    <p class="mb-2 text-white font-medium">Support</p>
+                    <a class="hover:text-orange-400 transition" href="/#faq">FAQs</a>
+                    <a class="hover:text-orange-400 transition" href="contact.html">Contact</a>
+                    <a class="hover:text-orange-400 transition" href="/">Term of use</a>
+                    <a class="hover:text-orange-400 transition" href="/">Cookie policy</a>
+                </ul>
+
+                <ul class="flex flex-col gap-3 text-gray-300">
+                    <p class="mb-2 text-white font-medium">Media</p>
+                    <a class="hover:text-orange-400 transition" href="https://x.com/leumaxt?s=11"
+                        target="_blank">Twitter</a>
+                    <a class="hover:text-orange-400 transition"
+                        href="https://www.linkedin.com/company/18806510/admin/feed/posts/" target="_blank">LinkedIn</a>
+                    <a class="hover:text-orange-400 transition" href="https://www.instagram.com/leumaxtechnology/"
+                        target="_blank">Instagram</a>
+                    <a class="hover:text-orange-400 transition" href="https://www.facebook.com/leumaxtechnologies"
+                        target="_blank">Facebook</a>
+                    <a class="hover:text-orange-400 transition" href="https://www.youtube.com/@leumaxtechnology4949"
+                        target="_blank">Youtube</a>
+                </ul>
+            </div>
+        </div>
+        <p class="text-center py-8 text-gray-400">
+            Copyright © 2025 Leumax Technology. All Rights Reserved by Leumax Technology
+        </p>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="fixed z-50 bottom-5 right-5">
+        <a href="https://wa.me/7053338151?text=Hello" target="_blank" aria-label="Chat on WhatsApp">
+            <img src="images/whatsapp.jpeg" width="60" height="60" alt=""
+                class="rounded-full shadow-lg hover:scale-110 transition" />
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

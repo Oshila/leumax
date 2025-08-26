@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leumax Technology</title>
+  <meta name="description" content="We connect your ideas with digital reality—Web & Mobile Development, UI/UX, SEO, Digital Marketing, and Training at Leumax Academy."/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-gray-800 selection:bg-orange-500/20 selection:text-white">
+  <!-- Sticky Nav -->
+<header class="fixed top-0 inset-x-0 z-50 bg-white/70 backdrop-blur border-b border-gray-200">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-16 h-[70px] flex items-center justify-between">
+      <!-- Brand -->
+      <a href="/" class="flex items-center gap-3">
+        <img src="/_next/static/media/logo-light.09bdaab9.png" alt="Leumax logo" class="h-8 w-auto" />
+        <span class="sr-only">Leumax Technology</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="hidden md:flex items-center gap-7 text-sm">
+        <li><a href="/" class="hover:text-orange-400 transition">Home</a></li>
+        <li><a href="services.html" class="hover:text-orange-400 transition">Services</a></li>
+        <li><a href="programs.html" class="hover:text-orange-400 transition">Programs</a></li>
+        <li><a href="about.html" class="hover:text-orange-400 transition">About</a></li>
+        <li><a href="ioT.html" class="hover:text-orange-400 transition">IoT</a></li>
+        <li><a href="product.html" class="hover:text-orange-400 transition">Products</a></li>
+        <li><a href="academy.html" class="hover:text-orange-400 transition">Academy</a></li>
+        
+
+        <li>
+          <a href="contact.html" class="inline-flex items-center gap-2 rounded-2xl px-4 py-2 bg-orange-500 hover:bg-orange-600 transition">
+            Contact Us
+          </a>
+        </li>
+      </ul>
+
+      <!-- Mobile hamburger -->
+      <button id="mobile-toggle" class="md:hidden inline-flex items-center justify-center rounded-lg w-10 h-10 border border-white/10 hover:bg-white/5"
+              aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+        <svg id="icon-open" class="block" width="32" height="32" viewBox="0 0 24 24" fill="none">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <svg id="icon-close" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-white/10 bg-white">
+      <div class="px-5 py-4 space-y-2">
+        <a href="/" class="block px-3 py-2 rounded-lg hover:bg-white/5">Home</a>
+        <a href="services.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Services</a>
+        <a href="programs.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Programs</a>
+        <a href="about.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">About</a>
+        <a href="ioT.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">IoT</a>  
+        <a href="product.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Products</a>
+        <a href="academy.html" class="block px-3 py-2 rounded-lg hover:bg-white/5">Academy</a>
+     
+
+        <a href="contact.html" class="block px-3 py-2 rounded-lg bg-orange-500 hover:bg-orange-600 text-center">Contact Us</a>
+      </div>
+    </div>
+  </header>
+  <!-- MAIN -->
+  <main class="pt-[70px] max-w-7xl mx-auto px-5 lg:px-16">
+    <!-- HERO -->
+    <section id="home" class="scroll-mt-24 relative py-16 md:py-24">
+      <p class="border border-orange-500 text-orange-400 text-xs inline-flex px-2 rounded-full">We Build To Last</p>
+      <h1 class="mt-4 text-3xl md:text-5xl lg:text-6xl font-semibold leading-tight">
+        We are connecting <span class="block font-bold">People, Technology &amp; Data</span>
+      </h1>
+      <p class="max-w-2xl pt-5 text-black-300">
+        We connect your ideas with digital reality, creating impactful solutions that accelerate business growth,
+        nurture employee engagement, and enrich customer experiences.
+      </p>
+      <div class="pt-8 flex gap-4 flex-wrap">
+        <a href="/services" class="px-5 py-3 rounded-2xl bg-orange-500 hover:bg-orange-600 transition">Our Services</a>
+        <a href="/academy" class="px-5 py-3 rounded-2xl border border-orange-500 text-orange-400 hover:bg-orange-500/10 transition">Our Training</a>
+      </div>
+
+      <img src="images/hero.jpg" alt="hero image"
+           class="w-full mt-10 block md:h-[350px] lg:h-[500px] object-cover rounded-xl border border-white/10" />
+    </section>
+
+    <!-- HOW WE WORK -->
+    <section id="how" class="scroll-mt-24 py-20">
+      <div class="flex flex-col md:flex-row md:justify-between gap-4">
+        <p class="text-orange-400">How We Work</p>
+        <h2 class="text-2xl md:text-4xl lg:text-5xl font-medium md:w-[70%] leading-snug">
+          Experience a streamlined process and achieve your IT goals with us.
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+        <div class="p-6 rounded-2xl border border-white/10 bg-white/5">
+          <span class="text-4xl text-gray-400">01.</span>
+          <h3 class="text-2xl font-medium mt-6">Fill out “Get Quote”</h3>
+          <p class="text-black-300 mt-2">A streamlined process to receive personalized quotes for our IT support.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-white/10 bg-white/5">
+          <span class="text-4xl text-gray-400">02.</span>
+          <h3 class="text-2xl font-medium mt-6">Get Free Consultation</h3>
+          <p class="text-black-300 mt-2">Where innovation meets expertise to elevate your goals.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-white/10 bg-white/5">
+          <span class="text-4xl text-gray-400">03.</span>
+          <h3 class="text-2xl font-medium mt-6">Start the project</h3>
+          <p class="text-black-300 mt-2">Ensuring timely solutions and a seamless journey to your goals.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ / IT Solutions -->
+    <section id="faq" class="scroll-mt-24 py-20 bg-black/85 rounded-3xl border border-white/10">
+      <div class="lg:flex lg:items-center lg:gap-10">
+        <div class="hidden lg:block w-[40%]">
+          <img src="images/solution.jpg" alt="IT solutions" class="w-full rounded-2xl" />
+        </div>
+
+        <div class="w-full max-w-[700px] mx-auto lg:mx-0">
+          <h2 class="text-2xl md:text-4xl lg:text-5xl font-medium leading-snug text-white">
+            We provide <span class="text-orange-400">IT solutions</span> tailored to your needs.
+          </h2>
+
+          <div class="mt-10 space-y-3">
+            <!-- Accordion item -->
+            <div class="rounded-xl border border-white/10 overflow-hidden">
+              <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                <span class="text-lg mr-auto text-white">IT Consultant</span>
+                <span class="text-white">+</span>
+              </button>
+              <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                IT consulting helps you utilize IT & digital to optimally achieve your business goals.
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-white/10 overflow-hidden">
+              <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                <span class="text-lg mr-auto text-white">Product Design</span>
+                <span class="text-white">+</span>
+              </button>
+              <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                Blending user needs with business goals to deliver consistently successful products.
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-white/10 overflow-hidden">
+              <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                <span class="text-lg mr-auto text-white">IOT Engineering</span>
+                <span class="text-white text-white">+</span>
+              </button>
+              <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                Building and maintaining smart connected products—from wearables to vehicles.
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-white/10 overflow-hidden">
+              <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                <span class="text-lg mr-auto text-white">Sales &amp; Marketing</span>
+                <span class="text-white">+</span>
+              </button>
+              <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                Strategies to promote your services, generate leads, and drive revenue.
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-white/10 overflow-hidden">
+              <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                <span class="text-lg mr-auto text-white">Web Development</span>
+                <span class="text-white">+</span>
+              </button>
+              <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                Creating, building, and maintaining high-performance websites & web apps.
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-white/10 overflow-hidden">
+              <button class="accordion-btn w-full text-left px-4 py-4 flex items-center justify-between">
+                <span class="text-lg mr-auto text-white">Mobile App Development</span>
+                <span class="text-white">+</span>
+              </button>
+              <div class="accordion-content hidden px-4 pb-4 text-gray-300">
+                Native & cross-platform apps for iOS and Android devices.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMY -->
+    <section id="academy" class="scroll-mt-24 py-20">
+      <div class="flex flex-col md:flex-row md:justify-between gap-4">
+        <p class="text-orange-400">Leumax Academy</p>
+        <div class="md:w-[70%]">
+          <h2 class="text-2xl md:text-4xl lg:text-5xl font-medium leading-snug">
+            Leumax Academy, an integral part of Leumax Technology
+          </h2>
+          <p class="py-5 text-black">
+            A dynamic learning hub offering cutting-edge courses to equip students with in-demand skills.
+          </p>
+          <a href="/academy" class="inline-flex px-5 py-3 rounded-2xl border border-orange-500 text-orange-400 hover:bg-orange-500/10 transition">
+            Explore Courses
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap flex-col md:flex-row md:justify-between md:items-center gap-y-5 md:gap-y-12 mt-16 w-full">
+        <!-- using your provided image paths -->
+        <img src="images/image1.jpg"    alt="academy image 1" class="object-cover w-full md:w-[31%] rounded-xl" />
+        <img src="images/image2.jpg"  alt="academy image 8" class="object-cover w-full md:w-[31%] rounded-xl md:-mb-[80px]" />
+        <img src="images/image3.jpg"   alt="academy image 9" class="object-cover w-full md:w-[31%] rounded-xl md:-mb-[160px]" />
+        <img src="images/image4.jpg"    alt="academy image 2" class="object-cover w-full md:w-[31%] rounded-xl" />
+        <img src="images/image5.jpg"  alt="academy image 3" class="object-cover w-full md:w-[31%] rounded-xl md:-mb-[80px]" />
+        <img src="images/image6.jpg"   alt="academy image 4" class="object-cover w-full md:w-[31%] rounded-xl md:-mb-[160px]" />
+        <img src="images/image7.jpg"   alt="academy image 5" class="object-cover w-full md:w-[31%] rounded-xl" />
+        <img src="images/image8.jpg"    alt="academy image 6" class="object-cover w-full md:w-[31%] rounded-xl md:-mb-[80px]" />
+        <img src="images/image9.jpg"  alt="academy image 7" class="object-cover w-full md:w-[31%] rounded-xl md:-mb-[160px]" />
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section id="clients" class="scroll-mt-24 py-20">
+      <h2 class="text-2xl md:text-4xl lg:text-5xl font-medium leading-snug">Our Clients</h2>
+      <div class="flex flex-wrap gap-y-10 justify-between md:items-center mt-16">
+        <div class="w-[48%] md:w-[31%] flex justify-center">
+          <img src="images/client1.jpg" alt="Premier" class="w-full object-cover" />
+        </div>
+        <div class="w-[48%] md:w-[31%] flex justify-center">
+          <img src="images/client2.jpg" alt="Collins" class="w-full object-cover" />
+        </div>
+        <div class="w-[48%] md:w-[31%] flex justify-center">
+          <img src="images/client3.jpg" alt="Microsoft" class="w-full object-cover" />
+        </div>
+        <div class="w-[48%] md:w-[31%] flex justify-center">
+          <img src="images/client4.jpg" alt="Google" class="w-full object-cover" />
+        </div>
+        <div class="w-[48%] md:w-[31%] flex justify-center">
+          <img src="images/client5.jpg" alt="Liberty" class="w-full object-cover" />
+        </div>
+        <div class="w-[48%] md:w-[31%] flex justify-center">
+          <img src="images/client6.jpg" alt="Ondo State" class="w-full object-cover" />
+        </div>
+      </div>
+    </section>
+
+        <!-- CTA -->
+    <section id="contact" class="scroll-mt-24 py-20 text-center border-y border-white/10">
+      <h2 class="text-2xl md:text-4xl lg:text-5xl font-medium leading-normal mb-6">
+        Have A Project In Mind? <br class="hidden md:block" /> Let’s Work Together
+      </h2>
+      <a href="contact.html" class="inline-flex items-center gap-2 rounded-2xl px-6 py-3 bg-orange-500 hover:bg-orange-600 transition">
+        Request Quote
+      </a>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-black/80 text-white px-5 lg:px-16">
+    <div class="max-w-7xl mx-auto py-12 border-b border-white/10 flex flex-col lg:flex-row gap-10">
+      <div class="max-w-sm">
+        <a href="/"><img src="/_next/static/media/logo-light.09bdaab9.png" alt="Leumax logo" class="h-10 w-auto"/></a>
+        <p class="text-lg mt-5 text-gray-300">
+          A digital software company in Lagos. We provide Web Design &amp; Development, Branding, SEO,
+          Digital Marketing, UI/UX, and Mobile App Development.
+        </p>
+      </div>
+
+      <div class="flex gap-20 flex-wrap">
+        <ul class="flex flex-col gap-3 text-gray-300">
+          <p class="mb-2 text-white font-medium">Company</p>
+          <a class="hover:text-orange-400 transition" href="/">Home</a>
+          <a class="hover:text-orange-400 transition" href="/about">About us</a>
+          <a class="hover:text-orange-400 transition" href="/services">Services</a>
+          <a class="hover:text-orange-400 transition" href="/academy">Academy</a>
+        </ul>
+
+        <ul class="flex flex-col gap-3 text-gray-300">
+          <p class="mb-2 text-white font-medium">Programs</p>
+          <a class="hover:text-orange-400 transition" href="/programs/tech2kids">Tech2kids</a>
+          <a class="hover:text-orange-400 transition" href="/programs/tech4japa">Tech4japa</a>
+          <a class="hover:text-orange-400 transition" href="/programs/tech2jobs">Tech2jobs</a>
+          <a class="hover:text-orange-400 transition" href="/programs/corps2tech">Corps2tech</a>
+        </ul>
+
+        <ul class="flex flex-col gap-3 text-gray-300">
+          <p class="mb-2 text-white font-medium">Support</p>
+          <a class="hover:text-orange-400 transition" href="/#faq">FAQs</a>
+          <a class="hover:text-orange-400 transition" href="contact.html">Contact</a>
+          <a class="hover:text-orange-400 transition" href="/">Term of use</a>
+          <a class="hover:text-orange-400 transition" href="/">Cookie policy</a>
+        </ul>
+
+        <ul class="flex flex-col gap-3 text-gray-300">
+          <p class="mb-2 text-white font-medium">Media</p>
+          <a class="hover:text-orange-400 transition" href="https://x.com/leumaxt?s=11" target="_blank">Twitter</a>
+          <a class="hover:text-orange-400 transition" href="https://www.linkedin.com/company/18806510/admin/feed/posts/" target="_blank">LinkedIn</a>
+          <a class="hover:text-orange-400 transition" href="https://www.instagram.com/leumaxtechnology/" target="_blank">Instagram</a>
+          <a class="hover:text-orange-400 transition" href="https://www.facebook.com/leumaxtechnologies" target="_blank">Facebook</a>
+          <a class="hover:text-orange-400 transition" href="https://www.youtube.com/@leumaxtechnology4949" target="_blank">Youtube</a>
+        </ul>
+      </div>
+    </div>
+    <p class="text-center py-8 text-gray-400">
+      Copyright © 2025 Leumax Technology. All Rights Reserved by Leumax Technology
+    </p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <div class="fixed z-50 bottom-5 right-5">
+    <a href="https://wa.me/7053338151?text=Hello" target="_blank" aria-label="Chat on WhatsApp">
+      <img src="images/whatsapp.jpeg" width="60" height="60" alt="" class="rounded-full shadow-lg hover:scale-110 transition"/>
+    </a>
+  </div>
+
+  <!-- JS: Mobile menu + Accordion -->
+ <script src="script.js"></script>
+</body>
+</html>
